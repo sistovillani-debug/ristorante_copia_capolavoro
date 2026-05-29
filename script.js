@@ -2,13 +2,13 @@
 // INSERISCI QUI LA TUA CONFIGURAZIONE FIREBASE
 // ==========================================
 const firebaseConfig = {
-    apiKey: "AIzaSyB5Uc3K7_0fnZZV-E3-cbLCrCagucCJuxQ",
-    authDomain: "menu-67421.firebaseapp.com",
-    projectId: "menu-67421",
-    storageBucket: "menu-67421.firebasestorage.app",
-    messagingSenderId: "975456424276",
-    appId: "1:975456424276:web:560c366265f116deb038c1",
-    measurementId: "G-E9M2Y2R4T6"
+  apiKey: "AIzaSyBmkUNnaL44Ly6EcYkCFqg5sf7F8GNgacQ",
+  authDomain: "capolavoro-3468e.firebaseapp.com",
+  projectId: "capolavoro-3468e",
+  storageBucket: "capolavoro-3468e.firebasestorage.app",
+  messagingSenderId: "59384672193",
+  appId: "1:59384672193:web:c32f9aea6cf451bee94940",
+  measurementId: "G-HYXE25TW6D"
 };
 
 if (!window.firebase) {
